@@ -1,0 +1,9 @@
+config.json
+state.json
+portable.txt
+data/
+work/
+snapshots/
+*.exe
+*.pdb
+*.log

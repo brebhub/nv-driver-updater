@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "notes": "Example config for NVIDIA Driver Updater. Leave gpu.psid/pfid null or run Auto-Detect to fill automatically for any NVIDIA desktop or laptop GPU.",
+  "gpu": {
+    "autoDetect": true,
+    "name": "",
+    "psid": null,
+    "pfid": null,
+    "osID": 57,
+    "dch": 1,
+    "upCRD": 0,
+    "notebook": false
+  },
+  "install": {
+    "flags": [
+      "-s",
+      "-clean",
+      "-noreboot",
+      "-noeula"
+    ],
+    "excludeComponents": [],
+    "minAgeDays": 14,
+    "blockedVersions": [
+      "621.14",
+      "621.24"
+    ],
+    "blockedReason": "NVDisplay.Container idle SSD write bug (nvtopps\\nct\\nvlog.nvlgstg)"
+  },
+  "restore": {
+    "controlPanel": true,
+    "displayLayout": true,
+    "shadowPlay": true,
+    "nvidiaAppSettings": true,
+    "profile3d": null,
+    "profileInspector": null
+  },
+  "checks": {
+    "nvDisplayWrites": true,
+    "autoDetectShadowplayMod": true,
+    "shadowplayScript": null,
+    "audioAuditScript": null,
+    "mic": null
+  },
+  "colors": []
+}
